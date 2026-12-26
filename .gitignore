@@ -1,0 +1,15 @@
+/vendor
+/.env
+/.env.backup
+/.env.production
+/bootstrap/cache/*.php
+/storage/*.key
+/storage/app/public/recordings
+/public/storage
+.phpunit.cache
+*.log
+database/*.sqlite
+database/*.sqlite-journal
+.phpunit.result.cache
+/node_modules
+/public/hot
